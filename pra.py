@@ -1,7 +1,6 @@
 import numpy as np
 from collections import Counter
 
-# Decision Tree (simple version reused)
 class DecisionTree:
     def __init__(self, max_depth=3):
         self.max_depth = max_depth
