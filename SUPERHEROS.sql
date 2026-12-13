@@ -1,3 +1,4 @@
+
 SQL> SELECT * FROM OMNIVERSE;
 
 SUPERHEROS                                         MOVIE_YEAR
