@@ -1,15 +1,10 @@
 #include <stdio.h>
-
-// Function to return max of two numbers
 int max(int a, int b) {
     return (a > b) ? a : b;
 }
 
-// 0/1 Knapsack function
 int knapsack(int W, int wt[], int val[], int n) {
     int dp[n+1][W+1];
-
-    // Build table dp[][]
     for (int i = 0; i <= n; i++) {
         for (int w = 0; w <= W; w++) {
 
